@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-delete-this-directory.txt
+pip-wheel-metadata/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Flask
+instance/
+.instance/
+*.db
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Deployment
+build/
+dist/

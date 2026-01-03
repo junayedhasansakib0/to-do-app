@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify Email - To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="time-display">
+      Current Time: <span id="current-time"></span>
+    </div>
+    <div class="container">
+      <div class="card">
+        <h1>Verify Your Email</h1>
+        <p>Enter the code sent to your email.</p>
+        <form id="verify-form">
+          <input type="email" id="email" placeholder="Email" required />
+          <input
+            type="text"
+            id="code"
+            placeholder="Verification Code"
+            required
+          />
+          <button type="submit" class="btn">Verify</button>
+        </form>
+        <p>Back to <a href="signup.html">Sign Up</a></p>
+      </div>
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>

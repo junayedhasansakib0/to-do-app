@@ -1,0 +1,5 @@
+Flask==3.0.0
+werkzeug==3.0.1  # For password hashing
+python-dotenv==1.0.0  # For environment variables
+PyJWT==2.8.0  # For JWT authentication
+flask-cors==4.0.0  # For CORS support

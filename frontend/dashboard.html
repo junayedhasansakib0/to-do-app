@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="time-display">
+      Current Time: <span id="current-time"></span>
+    </div>
+    <div class="container">
+      <div class="card">
+        <h1>Your To-Do List</h1>
+        <form id="add-task-form">
+          <input
+            type="text"
+            id="description"
+            placeholder="Task Description"
+            required
+          />
+          <select id="priority">
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+          </select>
+          <select id="type">
+            <option value="Shopping">Shopping</option>
+            <option value="Education">Education</option>
+            <option value="Sports">Sports</option>
+            <option value="Personal">Personal</option>
+          </select>
+          <button type="submit" class="btn">Add Task</button>
+        </form>
+        <ul id="task-list" class="task-list"></ul>
+        <!-- Tasks will be added here dynamically -->
+        <button id="logout" class="btn secondary">Logout</button>
+      </div>
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
